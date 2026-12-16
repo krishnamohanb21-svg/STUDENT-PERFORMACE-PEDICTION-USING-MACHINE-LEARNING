@@ -63,8 +63,8 @@ Exploratory Data Analysis (EDA)is a vital phase in data analysis involving the e
 
 # CODING
       
-       name = df.groupby('name')['G1'].mean().idxmax()
-       print("Highest Marks in G1",name)     
+#  name = df.groupby('name')['G1'].mean().idxmax()
+#  print("Highest Marks in G1",name)     
 
 # OUTPUT
 
@@ -75,8 +75,8 @@ Exploratory Data Analysis (EDA)is a vital phase in data analysis involving the e
 
 # CODING
        
-        name = df.groupby('name')['G2'].mean().idxmin()
-print("Lowest Marks in G2",name)
+# name = df.groupby('name')['G2'].mean().idxmin()
+# print("Lowest Marks in G2",name)
 
 
 # OUTPUT
@@ -89,8 +89,8 @@ print("Lowest Marks in G2",name)
 
 # CODING
 
-name = df.groupby('name')['G3'].mean().idxmax()
-print("Highest Marks in G3",name)
+# name = df.groupby('name')['G3'].mean().idxmax()
+# print("Highest Marks in G3",name)
 
 
 # OUTPUT
