@@ -188,13 +188,13 @@ This project established a complete machine learning workflow for predicting stu
 
 # 10. Future Scope
 
-•	A larger and more representative dataset should be collected across multiple classes, academic terms or schools, with its source and collection process clearly documented.
-•	Real longitudinal records should be used. All predictors should be available before the final examination, and information that would not be known at the time of prediction should be excluded.
-•	Data quality, unusual values, the distribution of the target variable and possible artefacts of data generation should be thoroughly investigated.
-•	Models should be tuned using cross-validation, and additional approaches, such as regularised regression and gradient boosting, should be compared within a consistent evaluation pipeline.
-•	Feature importance and prediction errors should be assessed across relevant student groups, while ensuring that privacy is protected and that potential unfair bias is examined.
-•	If the objective is the early identification of students at risk, a pass/fail or risk threshold should be defined and validated, and recall, precision and F1-score should be evaluated for the at-risk group.
-•	A simple teacher-facing dashboard should be developed only after the model has demonstrated reliable performance. It should communicate uncertainty, and its predictions should serve as prompts for supportive review rather than as labels applied to students.
+1 A larger and more representative dataset should be collected across multiple classes, academic terms or schools, with its source and collection process clearly documented.
+2	Real longitudinal records should be used. All predictors should be available before the final examination, and information that would not be known at the time of prediction should be excluded.
+3 Data quality, unusual values, the distribution of the target variable and possible artefacts of data generation should be thoroughly investigated.
+4 Models should be tuned using cross-validation, and additional approaches, such as regularised regression and gradient boosting, should be compared within a consistent evaluation pipeline.
+5 Feature importance and prediction errors should be assessed across relevant student groups, while ensuring that privacy is protected and that potential unfair bias is examined.
+6	If the objective is the early identification of students at risk, a pass/fail or risk threshold should be defined and validated, and recall, precision and F1-score should be evaluated for the at-risk group.
+7 A simple teacher-facing dashboard should be developed only after the model has demonstrated reliable performance. It should communicate uncertainty, and its predictions should serve as prompts for supportive review rather than as labels applied to students.
 
 
 
